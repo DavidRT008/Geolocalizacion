@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mapas</string>
+    <string name="title_mapas">GEOLOCALIZACIÓN</string>
+    <string name="desc_world">Mundo</string>
+    <string name="btn_google_maps">Google Maps</string>
+    <string name="btn_open_street_map">OpenStreetMap</string>
+</resources>
